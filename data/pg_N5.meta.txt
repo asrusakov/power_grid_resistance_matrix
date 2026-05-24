@@ -1,0 +1,10 @@
+name = N5
+nx = 5
+ny = 1
+layers = 1
+n = 5
+r_seg_ohm = 1.25
+r_via_ohm = 0.1
+reff_a_1idx = 1
+reff_b_1idx = 5
+reff_reference = 5

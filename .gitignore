@@ -1,0 +1,38 @@
+# -------- Python --------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# -------- editor / OS --------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# -------- generated data --------
+# The presets up to N1k are small (< 50 KB total) and committed; N1M is
+# regenerated on demand and excluded by size.
+data/pg_N1M.*
+
+# -------- MATLAB --------
+*.asv
+*.mat
+
+# -------- this project --------
+# Local Claude harness state — never share.
+.claude/
+# Verbatim copy of the cited paper — referenced only, not redistributed.
+paper.txt

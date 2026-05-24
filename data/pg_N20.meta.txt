@@ -1,0 +1,10 @@
+name = N20
+nx = 5
+ny = 4
+layers = 1
+n = 20
+r_seg_ohm = 1.25
+r_via_ohm = 0.1
+reff_a_1idx = 1
+reff_b_1idx = 20
+reff_reference = 2.552541544

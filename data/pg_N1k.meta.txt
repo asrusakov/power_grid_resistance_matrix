@@ -1,0 +1,10 @@
+name = N1k
+nx = 25
+ny = 20
+layers = 2
+n = 1000
+r_seg_ohm = 1.25
+r_via_ohm = 0.1
+reff_a_1idx = 1
+reff_b_1idx = 500
+reff_reference = 5.171588353

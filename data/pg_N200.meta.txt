@@ -1,0 +1,10 @@
+name = N200
+nx = 10
+ny = 10
+layers = 2
+n = 200
+r_seg_ohm = 1.25
+r_via_ohm = 0.1
+reff_a_1idx = 1
+reff_b_1idx = 100
+reff_reference = 3.837455478
